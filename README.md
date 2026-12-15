@@ -1,7 +1,7 @@
 <!-- portfolio
 title: College Event Registration | S M Techno Vanza 2K25
 category: Web utility
-badge: Google Sheets Powered Registration
+badge: ??? Google Sheets Powered Registration
 summary: A lightweight event registration page for S M Techno Vanza 2K25 with a code-gated participation form backed by Google Apps Script and Google Sheets, plus an admin table to view registrations.
 tags: HTML, CSS, JavaScript, Google Apps Script, Google Sheets
 link: https://pravinga513.github.io/Event/
